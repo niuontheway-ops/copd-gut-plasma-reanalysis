@@ -1,0 +1,17 @@
+{
+  "Additional sample data": [
+    "BMI",
+    "Gender",
+    "Race",
+    "Smoking Status"
+  ],
+  "Factors": [
+    "COPD"
+  ],
+  "agreement_with_first_block_for_audited_fields": [
+    true,
+    true,
+    true,
+    true
+  ]
+}

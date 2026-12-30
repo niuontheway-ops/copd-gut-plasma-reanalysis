@@ -1,0 +1,24 @@
+source,measure,n,evidence
+Published COPDGene,Initially selected,1136,Gillenwater 2021 sections 4.1 to 4.3 and Table 1
+Published COPDGene,After selection,839,Gillenwater 2021 sections 4.1 to 4.3 and Table 1
+Published COPDGene,Reported cases summed over sexes,391,Gillenwater 2021 sections 4.1 to 4.3 and Table 1
+Published SPIROMICS,Initially selected,649,Gillenwater 2021 sections 4.1 to 4.3 and Table 1
+Published SPIROMICS,After selection,446,Gillenwater 2021 sections 4.1 to 4.3 and Table 1
+Published SPIROMICS,Reported cases summed over sexes,242,Gillenwater 2021 sections 4.1 to 4.3 and Table 1
+ST001639,All metadata with COPD=case,262,Public metadata
+ST001639,All metadata with COPD=control,375,Public metadata
+ST001639,All metadata with COPD=NA,12,Public metadata
+ST001639,clinical_rows,649,audit.json
+ST001639,matrix_samples,648,audit.json
+ST001639,excluded_missing_copd,12,audit.json
+ST001639,case,262,audit.json
+ST001639,control,374,audit.json
+ST001639,Complete records for indolepropionate,609,S7
+ST001639,Complete records for indoleacetate,623,S7
+ST001639,Complete records for indolelactate,623,S7
+ST001639,Complete records for p-cresol sulfate,623,S7
+ST001639,Complete records for hippurate,623,S7
+ST002088,All metadata,648,Public metadata
+ST002088,Never smokers,57,Public metadata
+ST002088,Never smokers with dash recoded to zero pack-years,55,Public metadata and spiromics_fev1_audit.json
+ST002088,Complete for each FEV1 model,639,S5

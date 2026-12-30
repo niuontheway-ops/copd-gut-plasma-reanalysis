@@ -1,0 +1,5 @@
+resource,source,sha256
+Supplementary archive,https://pmc-oa-opendata.s3.amazonaws.com/PMC7999201.1/metabolites-11-00161-s001.zip,c8ca3ce2ece7bfda006c494bd05d5b1a62c6aa0d240607dcaed7b86a5f6ee79b
+Supplementary Tables_22Feb2021.xlsx,https://pmc-oa-opendata.s3.amazonaws.com/PMC7999201.1/metabolites-11-00161-s001.zip,3a55ea65675de3e0fda20b4db847b86255aea9eadadbd2707060a55560a069e9
+ST001639 mwTab response,https://www.metabolomicsworkbench.org/rest/study/study_id/ST001639/mwtab,c912341c5e3ee540d1b30601062a761258d149fe95059c05277bf03c5d93fe88
+ST002088 mwTab response,https://www.metabolomicsworkbench.org/rest/study/study_id/ST002088/mwtab,0a4a8ffb2a1ad355e883479ca1d7f74cc8fcc35fd1716eb1ef471871e8a75c34

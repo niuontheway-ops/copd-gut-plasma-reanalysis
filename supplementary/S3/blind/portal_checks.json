@@ -1,0 +1,61 @@
+{
+  "listing": "https://www.metabolomicsworkbench.org/data/data_table_output.php?STUDY_ID=ST001639&STUDY_TYPE=MS&RESULT_TYPE=1",
+  "checks": [
+    {
+      "analysis": "AN002681",
+      "file": "MSdata_ST001639_AN002681.txt",
+      "sha256": "4894bd8d2e3896b422b65fd6931b937fba477ef5c0ab297d3b23f10c22eb4689",
+      "mwtab_sha256": "3d16664f854d62cebd2f154d800bfc7681c1bc29d23f3abc61b5ca0f32d63366",
+      "samples": 648,
+      "features": 258,
+      "entries": 167184,
+      "matching_COPD_factors": true,
+      "unequal_cells": 0,
+      "missingness_identical": true,
+      "empty_trailing_row": true,
+      "changed_punctuation": 16
+    },
+    {
+      "analysis": "AN002682",
+      "file": "MSdata_ST001639_AN002682.txt",
+      "sha256": "1b9008a32d5f3ad8b3e2a6b572f8e6282aa76351e92156bfc521c9dca3c8660f",
+      "mwtab_sha256": "667d8493dfc087a45a35be41a01146830a500f396c07a91928604cc818eeafe1",
+      "samples": 648,
+      "features": 232,
+      "entries": 150336,
+      "matching_COPD_factors": true,
+      "unequal_cells": 0,
+      "missingness_identical": true,
+      "empty_trailing_row": true,
+      "changed_punctuation": 33
+    },
+    {
+      "analysis": "AN002683",
+      "file": "MSdata_ST001639_AN002683.txt",
+      "sha256": "f833f3af8d9cbccae056964669504abd86c30406eb8f36947d52330b88fc7a04",
+      "mwtab_sha256": "0a290c229f97732d11ab086c4694bc37fba20f8f7b996b328a60bbc4096a9e30",
+      "samples": 648,
+      "features": 588,
+      "entries": 381024,
+      "matching_COPD_factors": true,
+      "unequal_cells": 0,
+      "missingness_identical": true,
+      "empty_trailing_row": true,
+      "changed_punctuation": 47
+    },
+    {
+      "analysis": "AN002684",
+      "file": "MSdata_ST001639_AN002684.txt",
+      "sha256": "edb3201e93702ae552fda45cace7c5f2415e76e83401769fdfb3d69e9bb60f88",
+      "mwtab_sha256": "b86263967291b85149aa074504a27db87ab849584066a8e32c44dbbc046477cb",
+      "samples": 648,
+      "features": 96,
+      "entries": 62208,
+      "matching_COPD_factors": true,
+      "unequal_cells": 0,
+      "missingness_identical": true,
+      "empty_trailing_row": true,
+      "changed_punctuation": 7
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+table,source,subset,n_tests,n_q_below_005,min_q,max_abs_difference,p_field,q_field,interpretation
+S2,Arivale,all eligible rows,355,90,2.600824762879161e-07,1.1102230246251565e-16,p,q_bh_all,Arithmetic check
+S3,DATA2873,all eligible rows,85,0,0.9988142498339312,0.0,p,q_bh_stool,Arithmetic check
+S5,ST002088,all eligible rows,5,1,0.00587125472752186,5.551115123125783e-17,p,q_bh_5,Arithmetic check
+S7,ST001639,all eligible rows,5,1,0.04203495070402054,1.1102230246251565e-16,p,q_bh_5,Arithmetic check
+S12,AECOPD,all eligible rows,40,0,0.28118997447947,1.1102230246251565e-16,p,q_BH_40,Exploratory. Asymptotic Spearman P values with n=22.
+S13,AECOPD,all eligible rows,1400,0,0.4733912337248985,1.1102230246251565e-16,p,q_BH_1400,Exploratory. Asymptotic Spearman P values with n=22.
+S14,DATA2873,all eligible rows,86,0,0.12034828328525568,1.1102230246251565e-16,p,q_bh_case_genera,Arithmetic check
+S16,XuQ,all_participants,115,25,1.4649114826984238e-14,1.1102230246251565e-16,xuq_p,xuq_q_family,"Historical only. Family dependence not modelled. Do not interpret intervals, P or q."
+S16,XuQ,control_label_only,115,8,5.40869255018744e-10,1.1102230246251565e-16,xuq_p,xuq_q_family,"Historical only. Family dependence not modelled. Do not interpret intervals, P or q."
+S17,XuQ,all eligible rows,115,6,3.082063217857867e-14,1.1102230246251565e-16,p,q_bh_115,Arithmetic check
+S18,ST001639,all eligible rows,985,0,0.9968128933613911,1.1102230246251565e-16,p,q_bh_named,Historical only. Superseded by the defined full HC3 analysis.
+S19,Stool comparison,Bowerman2020,27,6,0.011423671901639369,6.938893903907228e-18,p,q_bh_within_cohort,Arithmetic check
+S19,Stool comparison,DATA2873,59,0,0.8087244139121386,1.1102230246251565e-16,p,q_bh_within_cohort,Arithmetic check
+S21,ST001639,original_covariates,5,1,0.04203495070402054,1.1102230246251565e-16,p,q_bh_5_within_specification,Arithmetic check
+S21,ST001639,plus_creatinine_relative_signal,5,1,0.03475954725046039,1.1102230246251565e-16,p,q_bh_5_within_specification,Arithmetic check

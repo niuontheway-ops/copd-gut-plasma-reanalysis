@@ -1,0 +1,9 @@
+accession,scope,copd_label,smoking_label,pack_year_action,n
+ST001639,complete public metadata,NA,current smoker,unavailable,2
+ST001639,complete public metadata,NA,former smoker,unavailable,10
+ST001639,complete public metadata,case,NA,unavailable,2
+ST001639,complete public metadata,case,current smoker,unavailable,85
+ST001639,complete public metadata,case,former smoker,unavailable,175
+ST001639,complete public metadata,control,NA,unavailable,5
+ST001639,complete public metadata,control,current smoker,unavailable,129
+ST001639,complete public metadata,control,former smoker,unavailable,241

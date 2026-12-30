@@ -1,0 +1,30 @@
+{
+  "result_files_verified": 10,
+  "inputs_verified": 9,
+  "replay_identical": [
+    "audit.json",
+    "datatable_all.csv",
+    "datatable_creatinine.csv",
+    "datatable_five.csv",
+    "mwtab_all.csv",
+    "mwtab_creatinine.csv",
+    "mwtab_five.csv",
+    "sources.json",
+    "summary.json"
+  ],
+  "replay_differs": [
+    "run.log (timestamps)"
+  ],
+  "mwtab": {
+    "checked": 31,
+    "singleton_observations_across_models": 41,
+    "max_abs_contrast_difference": 1.4771170397942512e-15,
+    "max_abs_se_difference": 7.771561172376096e-16
+  },
+  "datatable": {
+    "checked": 31,
+    "singleton_observations_across_models": 41,
+    "max_abs_contrast_difference": 1.4771170397942512e-15,
+    "max_abs_se_difference": 7.771561172376096e-16
+  }
+}

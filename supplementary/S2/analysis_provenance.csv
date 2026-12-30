@@ -1,0 +1,7 @@
+stage,analyses,evidence
+Initial|comparisons,ST001639 and Arivale associations with five annotations,Timing of candidate selection relative to first results unknown
+Related|endpoint,ST002088 metabolite associations with FEV₁,Date added unknown. Same source as ST001639.
+Additional|analyses,DATA2873 • AECOPD • XuQ • Bowerman • full screen • LTRC,Added after initial results. Exact order unknown.
+Creatinine|sensitivity,Five ST001639 models with a relative creatinine signal,Plan recorded 2 October 2026 after the initial analysis
+Release|audit,Sample linkage and coverage across seven releases,Within-release matching only
+Subsequent|checks,Published plasma estimates and five-test recalculation,Independent refit found 954 features with defined full HC3

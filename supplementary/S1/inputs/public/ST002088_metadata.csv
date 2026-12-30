@@ -1,0 +1,6 @@
+accession,scope,copd_label,smoking_label,pack_year_action,n
+ST002088,complete public metadata,no COPD field,Current Smoker,unchanged,215
+ST002088,complete public metadata,no COPD field,Former Smoker,unchanged,369
+ST002088,complete public metadata,no COPD field,NA,unchanged,7
+ST002088,complete public metadata,no COPD field,Never Smoked,unchanged,2
+ST002088,complete public metadata,no COPD field,Never Smoked,zero for dash,55

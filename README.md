@@ -1,27 +1,30 @@
-# Exploratory COPD gut–plasma reanalysis: code and derived-output snapshot
+# Plasma hippurate, COPD and gut microbial profiles
 
-This archive contains analysis/audit/plotting Python scripts, pinned package lists, aggregate result CSVs, and audit JSONs. It deliberately excludes all `sources/` files and participant-level data; obtain original inputs directly from their custodians using the accessions and DOI links in the manuscript's data-availability statement. A GitHub URL is not a repository DOI or evidence of journal acceptance.
+The [supplementary analyses](supplementary/README.md) contain the code and aggregate results for the comparison of seven public releases, the plasma analyses, the figure sources and [Tables S1–S21](supplementary/Tables/). Use the [ST001639 recalculation](supplementary/S3/README.md) for the wide plasma panel. Table S18 preserves the earlier output. The 954 models with estimable full HC3 covariance and the sensitivity analysis of 985 contrasts are reported separately.
+
+## Reproduce the analyses
+
+- [S1](supplementary/S1/README.md) reproduces the release audit, published comparisons and multiple-testing checks from aggregate inputs.
+- [S2](supplementary/S2/README.md) regenerates seven figures from aggregate data.
+- [S3](supplementary/S3/README.md) checks the ST001639 estimates and documents how to repeat the regressions on the public source files.
+- [File checksums](SHA256SUMS.txt) list SHA-256 digests of the distributed files. Retain the original line endings when checking them.
+
+The source studies control access to individual records. Use the [study identifiers, sources and reuse terms](supplementary/README.md#sources-and-reuse) to obtain these data. The initial archive and the creatinine analysis use a separate environment from the supplementary analyses.
+
+## Original cross-cohort analysis
+
+Extract [the analysis ZIP](COPD_GUT_PLASMA_CODE_DERIVED_RESULTS.zip) into a working directory with `scripts/`, `sources/` and `results/` subdirectories. The source data are excluded. The environment note in the module docstring of `analyze_pilot.py` was updated. All executable statements and all other files in the ZIP are unchanged. The [September archive](https://github.com/niuontheway-ops/copd-gut-plasma-reanalysis/blob/09714cdf795c1104094adf561c42b7c6bff649cc/COPD_GUT_PLASMA_CODE_DERIVED_RESULTS_2026-09-26.zip) is the reference for the original archive and helper-script hashes in S1 and the October addendum.
 
 Run on Python 3.12 after obtaining the public source files under the relative paths expected by each script. Install `requirements-pilot.txt` and `requirements-hummanet.txt` into the project-local `.deps` directory, then run in this order: `analyze_pilot.py`, `analyze_copd_stool.py`, `analyze_spiromics_fev1.py`, `analyze_aecopd_paired.py`, `analyze_xuq_gut_serum.py`, `audit_xuq_original_source.py`, `audit_published_ltrc.py`, `analyze_bowerman_stool.py`, `plot_cohort_flow.py`. The separate `analyze_mtbls9119.py` output is an eligibility audit, not a manuscript result. `fetch_public.py` and `audit_hummanet.py` help inspect/download public deposits but do not override their reuse terms.
 
-The scripts expect a project layout with `scripts/`, `sources/`, and `results/`. Some source files have reuse or attribution conditions. The authors have confirmed source-data reuse for this analysis; that confirmation does not grant permission to redistribute third-party participant-level files. The Arivale repository has no visible redistribution licence; the LTRC publisher supplement was used only for aggregate literature checking. Do not add any third-party source file to a public deposit solely because it was downloaded locally. A successful rerun is not an independent scientific validation.
+The authors' access to the source studies does not confer permission to redistribute participant-level records. The public Arivale subset has no explicit redistribution licence in the archived documentation. The LTRC workbooks supplied aggregate literature comparisons only.
 
-This is an exploratory analysis snapshot, not a validated biomarker or a same-person COPD gut–plasma–lung analysis. The authors have approved the manuscript and confirmed data reuse. These author confirmations do not establish that every analysis has been independently rerun in a clean environment, and this repository does not claim such validation. A GitHub commit is a versioned code record, not a repository DOI or evidence of journal acceptance.
+## Relative creatinine signal
 
-## Reviewer addendum published 4 October 2026
+The [October addendum](reviewer_addendum_2026-10-02/) includes the analysis plan, Python script, ten aggregate estimates in Table S21, Figure S5 and the audit record. The hippurate coefficient changed from 0.219943 to 0.220825 after adding an uncalibrated creatinine signal. This post hoc comparison cannot establish the adequacy of renal adjustment. Neither age nor measured clinical renal function was available for this analysis. The Benjamini–Hochberg correction was applied to five candidates within each model specification.
 
-`reviewer_addendum_2026-10-02/` contains the unchanged analysis script and fixed plan recorded on 2 October, all ten aggregate model estimates in S21, the S5 figure in PNG, TIFF and vector PDF formats, the run audit, and a file manifest. The earlier 26 September ZIP remains unchanged. No source matrices, participant identifiers, residuals, authors' private review materials, ethics documents or credentials are included in this addendum.
-
-The five original ST001639 candidate models were reproduced before fitting the five fixed models with an additional uncalibrated creatinine relative signal. The hippurate coefficient changes from 0.219943 to 0.220825. This is a post hoc sensitivity analysis, not adjustment for calibrated clinical creatinine or eGFR; renal-function and age confounding remain unresolved. BH correction is across five candidates separately within each specification, not project-wide error control. The earlier 985-feature correction is not replaced or recalculated here.
-
-### Reproduce the addendum
-
-First extract the original ZIP into a separate project directory, preserving its `scripts/` and `results/` layout. Obtain the four ST001639 assay matrices and its sample metadata directly from Metabolomics Workbench under the filenames recorded in the audit, subject to the applicable terms. Do not upload those source files to this repository. The new audit records the tested Python and package versions, source hashes and the exact original helper/results hashes.
-
-The old `requirements-pilot.txt` is not, by itself, a complete clean-environment guarantee: `pandas.read_html()` also requires a compatible HTML parser, such as `lxml`. Install the pinned original analysis dependencies and an appropriate parser in the environment you actually use. A clean-environment installation was not newly tested for this release.
+Obtain the four ST001639 assay matrices and their metadata from Metabolomics Workbench, using the filenames in the audit. Install the original dependencies and an HTML parser compatible with `pandas.read_html()`, such as `lxml`. Run the following command from the repository root, specifying the extracted project and a new output directory.
 
 ```text
 python reviewer_addendum_2026-10-02/analyze_renal_signal_sensitivity.py --source-project PATH_TO_EXTRACTED_ORIGINAL_PROJECT --output-dir PATH_TO_NEW_AGGREGATE_OUTPUTS
 ```
-
-The script verifies original-model agreement and exports only aggregate estimates, a forest figure and run metadata. The two original helper/result files needed by this addendum are already in the old ZIP; their hashes are recorded in the new audit and were checked before release. No Arivale or additional discovery-cohort analysis is required for this addendum. Plotting uses Codex-assisted Python code applied to observed aggregate estimates, not generated participant measurements. File checksums are listed in `SHA256SUMS.txt`.

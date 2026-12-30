@@ -1,0 +1,8 @@
+2026-12-30T16:31:55.529495+00:00 start
+Python 3.10.6 numpy 2.2.6 Windows
+deterministic double precision, no stochastic steps
+protocol SHA-256 855f91169f432cfe367127326225f451073568418060edb3d39632d3cd8b822d
+source SHA-256 8f1c6d4b9141fd6b25b89fc4115e1b2f9b1f254c464807f8e5039a649df6d5b1
+2026-12-30T16:31:55.854585+00:00 cross-checked all four pairs of official tables, sample annotations, covariates and labels
+2026-12-30T16:31:56.599347+00:00 full-rank estimators checked by SVD, candidate output tables identical across exports
+2026-12-30T16:31:56.599347+00:00 completed

@@ -1,0 +1,66 @@
+# Supplementary File S1. Public-release audit and plasma comparison
+
+This package rebuilds the release-level comparisons, checks how test selection affected multiplicity correction, and traces the numerical summaries to the deposited results. The unit for the availability audit is one selected release. Its denominator is seven, including two releases from SPIROMICS. These releases were selected during an exploratory analysis. They do not form a systematic sample of public datasets.
+
+## Reproduction
+
+Use Python 3.10 or later. The scripts depend only on the standard library and use no random sampling. The outputs were generated with Python 3.10.6. Extract the ZIP and run the following command in the directory containing this file. Choose a new output directory each time.
+
+    python -B run_audit.py check --compare
+
+The command requires no internet connection. It rebuilds each result from the aggregate inputs and compares its SHA-256 digest with the distributed result. The package contains no participant-level records. The script does not fit participant-level regression models. Those scripts, their dependency lists, source hashes and instructions are in the original analysis archive identified in the article.
+
+To retrieve the published supplementary coefficients and recheck the two public metadata records, use the optional command below. This downloads the complete public responses into memory. The analysis selects only the supplementary workbook and the SUBJECT_SAMPLE_FACTORS blocks. Only aggregate counts, the audited field names, published coefficients and file hashes are saved.
+
+    python -B source_extract.py public_check
+
+Compare the extracted files with inputs/public. A response hash can change after a repository update. If a hash differs, compare the field inventories, labels and counts before using the new version. Within each accession, the script aligns the four assay blocks by sample ID and checks the COPD and smoking fields for ST001639 and the smoking and pack-year fields for ST002088. It never matches individuals between releases.
+
+To reproduce inputs/archive from the public analysis repository, supply the original ZIP and the extracted addendum directory as follows. The addendum must contain its results directory.
+
+    python -B import_summaries.py COPD_GUT_PLASMA_CODE_DERIVED_RESULTS_2026-09-26.zip reviewer_addendum_2026-10-02 archive_check
+
+The inputs include the unmodified aggregate CSVs corresponding to Tables S1–S21, a baseline table for ST002088 and selected fields from six aggregate audit records. The initial archive provides S1–S20. The addendum provides S21. Tables S6, S16 and S18 are retained for provenance, subject to the limitations below. The corrected wide analysis uses inputs/mwtab_all.csv. This file, datatable_all.csv and extra_sensitivity.csv come from the independent ST001639 calculations in Supplementary File S3. The SHA-256 inventories identify the source files and the scripts used to interpret them. SHA256SUMS.txt covers all files distributed here except the checksum list itself.
+
+## Methods and result files
+
+### Availability
+
+The manually coded inventory in inputs/release_inventory.csv records source identifiers, the role of each release, specimen evidence and limiting conditions. The seven releases came from the original analysis. Counts of linked records come from the archived audits. A stool profile and any circulating metabolite signal must be linked by a key within one person. The broadest disease comparison requires one or more such people in each of the COPD and control groups in a single release. This deliberately permissive rule assesses availability only. It sets no precision requirement and does not establish simultaneous sampling. A control label in a longevity study cannot substitute for a verified COPD comparison.
+
+The selected AECOPD workbook contains X and F blocks. Treating X as blood is an inference. The workbook is assessed on its own contents, without assuming that the published article with a similar case count establishes a record-level link. XuQ specimens are described as plasma in the source and serum in the harmonized bundle. The audit retains the source designation and uses the archived bundle version. It does not certify that subsequent corrections have been incorporated. No exact genus label establishes measurement equivalence across assays.
+
+- results/release_coverage.csv lists the seven files or bundles and their within-release linkage counts. A zero means no usable pair in the selected material.
+- results/pairing_stages.csv applies nested conditions twice, first allowing the inferred AECOPD blood block and then requiring documented blood. Neither branch reaches a paired case and control before testing visit, panel or adjustment requirements. Age and renal variables are listed separately as available information. Their presence alone cannot establish adequate confounding control.
+
+### Denominators and labels
+
+- results/denominators.csv separates source selection, available metadata, samples with usable keys, deposited labels and complete records. The archived analysis used case = 1 and control = 0, checked assay factors against sample metadata, and retained only keyed measurements with those labels. A deposited label does not establish eligibility under the original clinical study's spirometric criteria. The published selection and adjustment details in inputs/published_design.csv were transcribed from Gillenwater et al., sections 4.1–4.3 and Table 1. The threshold in section 4.2 is recorded as printed. The public metadata do not document the derivation of the deposited COPD label.
+- In ST001639, matrix_samples counts 648 keyed records in each mwTab block. Each block also contained a column with positive values but no sample key. No match was imputed to the unlinked control record or to the all-zero row in the REST data table. Source files share an upstream processing history, which cannot be verified by comparing exports. Supplementary File S3 gives the key and signal checks.
+- results/smoking_margins.csv compares metadata and analysis pools separately within each accession. The ST001639 pool excludes records without a COPD label and the metadata record without a keyed measurement. ST002088 includes all assayed records before exclusions for model fields. Its 55 zero recodes apply only to never smokers with a dash in the pack-year field. A difference between marginal counts cannot identify individual changes in smoking classification.
+
+### Plasma contrasts and multiple testing
+
+- results/candidate_comparison.csv reports the five exact metabolite annotations. Gillenwater et al. supplementary sheets S2 and S3 provide the combined-sex COPD columns AU–AX. Sheet and row numbers are given for each value. The published beta, SE, nominal P and original BH-adjusted P are preserved. The new q5_post_hoc columns apply BH separately to only those five published P values in each cohort. They are post hoc sensitivity calculations. The published columns do not explicitly identify the binary reference level. No sign recoding, effect-size pooling or test of between-study heterogeneity was performed.
+- The ST001639 columns give the adjusted difference in standardized log2 plasma signal between deposited case and control labels, with HC3 95% intervals. The script requires identical baseline coefficients, intervals, P values and denominators in Tables S7, S18 and S21 and agreement within 1e-10 with the recalculated candidates. The published SPIROMICS analysis and ST001639 share a source, with different eligibility, processing and adjustment. Comparisons do not isolate any one of these differences.
+- results/wide_families.csv distinguishes the 954 models with defined full HC3 covariance from a sensitivity analysis of 985 COPD contrasts and the 985 historical fits in Table S18. Thirty-one full-rank models had at least one leverage value within 1e-11 of one, making the ordinary HC3 denominator undefined or numerically unstable. Supplementary File S3 documents the zero-weight calculation and the row-deletion check using a singular-value decomposition and a generalized inverse, retaining redundant columns. The archived P values are retained solely to trace the change. Agreement with BH arithmetic for the historical P values does not establish their validity.
+- results/export_comparison.csv checks the two recalculated series against Table S18. To reproduce the historical file's annotation keys, commas are replaced by underscores and apostrophes by carets. The script requires a unique match for each of the 1174 features. The 31 affected models contain 41 occurrences of unit leverage across fits. This is not a count of unique people. The largest discrepancies in nominal P for the 984 features other than methylnaphthyl sulfate (2)* are reported separately for each export.
+- results/hippurate_checks.csv compares each of the seven archived Table S6 estimates with the independent calculations. The current-smoker and F-labelled subsets each had one unit-leverage observation. Their numerical interval and P comparisons use the zero-weight case contrast alone. Full HC3 covariance was undefined. No subgroup inference or test of interactions is based on Table S6. The archive gives no prespecified reason for limiting the race subset to records labelled White.
+- results/family_checks.csv checks 15 sets of adjusted values. Each family is sorted by increasing nominal P. Moving backwards from rank m to 1, the algorithm takes the smaller of the previous minimum and m times the P value divided by its rank, capped at 1. It then restores the original order. The tolerance for differences from the deposited q values is 1e-12. These checks include a repeated baseline family in S21. The 15 checks do not represent independent studies or global error control. S18 includes only rows marked ok. Table S21 is split by model specification, S16 by population and S19 by cohort.
+
+### Feature selection and sensitivity analyses
+
+- Table S9 describes the released Arivale values after upstream processing. The public base_final.ipynb notebook retains metabolite columns with at least 70% nonmissing values and uses the column median for missing signals. The reanalysis log2-transformed positive released values. The original imputation mask was unavailable.
+- Tables S12 and S13 use Spearman rank correlations in 22 case records. The two-sided asymptotic t approximation can be inaccurate in small samples with tied ranks.
+- Table S16 retains two historical series of 115 models. Ordinary HC3 intervals ignored dependence within XuQ families. Do not use the archived XuQ intervals, P values or q values for inference. Their inclusion in results/family_checks.csv verifies arithmetic only. Figure S1 uses coefficients descriptively. Inference for XuQ is restricted to the family-clustered specification in Table S17. The Bacteroides–hippurate model used 117 records from 84 identifier prefixes.
+- results/feature_selection.csv traces the 71 retained Arivale features for hippurate. All five metabolites and all retained features contribute to the 355 tests. The eight displayed features exclude a terminal nan annotation and have the lowest nominal P among eligible features with q below 0.05. The stool comparison first retains exact names, then applies the Arivale hippurate threshold, and finally selects ten by the lowest DATA2873 nominal P. Repeated q values in S4 were checked against S2 to 1e-15 absolute tolerance after CSV serialization.
+- results/xuq_sensitivities.csv gives family-clustered Bacteroides–hippurate estimates from xuq_original_source_audit.json. The adjusted analysis also appears in S17. Generation-specific models use fewer covariates and therefore need not sum to the complete-case count of the fully adjusted analysis. Blank q values indicate that no adjusted value was reported for that specification.
+- results/verification.json records the recomputed checks, feature counts and model status counts. SUMMARY.md provides a brief interpretation.
+
+## Provenance
+
+Gillenwater et al., Metabolites 2021, 11, 161. DOI 10.3390/metabo11030161. The publisher identifies the article as CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). The ten original coefficient records were extracted from the supplementary workbook. The five-test recalculations were added here. Public source URLs and SHA-256 hashes are in inputs/public/public_source_sha256.csv.
+
+Metabolomics Workbench project PR001048, DOI 10.21228/M87D6G, studies ST001639 and ST002088. The ST002088 study summary describes the duplicate submission and different processing. Both public metadata records and the publication supplement were retrieved on 30 December 2026 UTC. The source files remain with their custodians. The archive input manifest identifies historical aggregate results separately from these retrievals.
+
+Source articles and deposits for Arivale, DATA2873, Bowerman, XuQ and the selected AECOPD workbook are identified in the inventory and in the accompanying article. The release-level conclusions are limited to the listed versions. The analysis does not test a combined biological mechanism, a diagnostic rule or a causal pathway.

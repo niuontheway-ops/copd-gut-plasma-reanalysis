@@ -1,0 +1,155 @@
+{
+  "release": {
+    "STUDY_ID": "ST001639",
+    "ANALYSIS_ID": "AN002681",
+    "VERSION": "1",
+    "CREATED_ON": "January 5, 2021, 2:15 pm"
+  },
+  "metadata_rows": 649,
+  "unique_sample_keys": 649,
+  "unique_nonplaceholder_subject_keys": 0,
+  "all_factor_counts": {
+    "case": 262,
+    "control": 375,
+    "NA": 12
+  },
+  "matrix_checks": [
+    {
+      "analysis": "AN002681",
+      "units": "AU",
+      "features": 258,
+      "attributes_and_class_labels_match": true,
+      "unique_named_measured": 648,
+      "datatable_rows": 649,
+      "datatable_all_zero": 1,
+      "same_key_order_as_first": true,
+      "unnamed_columns": 1,
+      "unnamed_positive_cells": 198,
+      "positive_cells": 129351,
+      "not_positive_or_missing": 37833,
+      "positive_mask_matches": true,
+      "annotation_order_matches": true,
+      "differing_positive_values": 0,
+      "affected_features": 0,
+      "max_abs_diff": 0.0,
+      "candidate_and_creatinine_disagreements": 0
+    },
+    {
+      "analysis": "AN002682",
+      "units": "AU",
+      "features": 232,
+      "attributes_and_class_labels_match": true,
+      "unique_named_measured": 648,
+      "datatable_rows": 649,
+      "datatable_all_zero": 1,
+      "same_key_order_as_first": true,
+      "unnamed_columns": 1,
+      "unnamed_positive_cells": 190,
+      "positive_cells": 124381,
+      "not_positive_or_missing": 25955,
+      "positive_mask_matches": true,
+      "annotation_order_matches": true,
+      "differing_positive_values": 25,
+      "affected_features": 3,
+      "max_abs_diff": 0.004999999999881766,
+      "candidate_and_creatinine_disagreements": 0
+    },
+    {
+      "analysis": "AN002683",
+      "units": "AU",
+      "features": 588,
+      "attributes_and_class_labels_match": true,
+      "unique_named_measured": 648,
+      "datatable_rows": 649,
+      "datatable_all_zero": 1,
+      "same_key_order_as_first": true,
+      "unnamed_columns": 1,
+      "unnamed_positive_cells": 403,
+      "positive_cells": 263661,
+      "not_positive_or_missing": 117363,
+      "positive_mask_matches": true,
+      "annotation_order_matches": true,
+      "differing_positive_values": 2848,
+      "affected_features": 17,
+      "max_abs_diff": 0.005000000004656613,
+      "candidate_and_creatinine_disagreements": 0
+    },
+    {
+      "analysis": "AN002684",
+      "units": "AU",
+      "features": 96,
+      "attributes_and_class_labels_match": true,
+      "unique_named_measured": 648,
+      "datatable_rows": 649,
+      "datatable_all_zero": 1,
+      "same_key_order_as_first": true,
+      "unnamed_columns": 1,
+      "unnamed_positive_cells": 84,
+      "positive_cells": 53529,
+      "not_positive_or_missing": 8679,
+      "positive_mask_matches": true,
+      "annotation_order_matches": true,
+      "differing_positive_values": 0,
+      "affected_features": 0,
+      "max_abs_diff": 0.0,
+      "candidate_and_creatinine_disagreements": 0
+    }
+  ],
+  "measured_records": 648,
+  "measured_factor_counts": {
+    "control": 374,
+    "case": 262,
+    "NA": 12
+  },
+  "unmeasured_metadata_factor_counts": {
+    "control": 1
+  },
+  "labelled": {
+    "n": 636,
+    "cases": 262,
+    "controls": 374
+  },
+  "excluded_by_covariate_in_labelled": {
+    "Gender": {
+      "n": 0,
+      "cases": 0,
+      "controls": 0
+    },
+    "Race": {
+      "n": 6,
+      "cases": 2,
+      "controls": 4
+    },
+    "BMI": {
+      "n": 0,
+      "cases": 0,
+      "controls": 0
+    },
+    "Smoking Status": {
+      "n": 7,
+      "cases": 2,
+      "controls": 5
+    }
+  },
+  "treatment_references": {
+    "Gender": "F",
+    "Race": "African American",
+    "Smoking Status": "current smoker"
+  },
+  "complete_covariates": {
+    "n": 623,
+    "cases": 258,
+    "controls": 365
+  },
+  "columns": [
+    "Intercept",
+    "COPD",
+    "Gender=M",
+    "Race=American Indian or Alaskan Native",
+    "Race=Asian",
+    "Race=Mixed",
+    "Race=White",
+    "BMI",
+    "Smoking Status=former smoker"
+  ]
+}

@@ -1,0 +1,14 @@
+segment,field,denominator,missing_or_nonpositive
+ST002088,fev1_l,648,1
+ST002088,age,648,0
+ST002088,bmi,648,0
+ST002088,pack_years,648,1
+ST002088,sex,648,0
+ST002088,race,648,0
+ST002088,smoking,648,7
+ST002088,site,648,0
+ST002088,indolepropionate,648,0
+ST002088,indoleacetate,648,0
+ST002088,indolelactate,648,0
+ST002088,p-cresol sulfate,648,0
+ST002088,hippurate,648,0

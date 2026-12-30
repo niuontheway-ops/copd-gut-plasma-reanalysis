@@ -1,0 +1,14 @@
+release,copd_label,smoking,metadata_n,analysis_pool_n,difference,analysis_pool
+ST001639,case,current smoker,85,85,0,Keyed measurement and COPD label before covariate exclusions
+ST001639,case,former smoker,175,175,0,Keyed measurement and COPD label before covariate exclusions
+ST001639,case,NA,2,2,0,Keyed measurement and COPD label before covariate exclusions
+ST001639,control,current smoker,129,129,0,Keyed measurement and COPD label before covariate exclusions
+ST001639,control,former smoker,241,240,1,Keyed measurement and COPD label before covariate exclusions
+ST001639,control,NA,5,5,0,Keyed measurement and COPD label before covariate exclusions
+ST001639,NA,current smoker,2,0,2,Keyed measurement and COPD label before covariate exclusions
+ST001639,NA,former smoker,10,0,10,Keyed measurement and COPD label before covariate exclusions
+ST001639,NA,NA,0,0,0,Keyed measurement and COPD label before covariate exclusions
+ST002088,no COPD field,Current Smoker,215,215,0,All assayed before covariate exclusions
+ST002088,no COPD field,Former Smoker,369,369,0,All assayed before covariate exclusions
+ST002088,no COPD field,Never Smoked,57,57,0,All assayed before covariate exclusions
+ST002088,no COPD field,NA,7,7,0,All assayed before covariate exclusions

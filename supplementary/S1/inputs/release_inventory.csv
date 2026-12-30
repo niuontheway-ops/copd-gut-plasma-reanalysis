@@ -1,0 +1,8 @@
+release,source,role,paired_evidence,paired_copd_cases,paired_controls_for_copd,concurrent_sampling_verified,five_blood_annotations,age_and_renal_information,first_limitation
+ST001639,10.21228/M87D6G,Plasma by deposited COPD label,absent,no,no,not applicable,yes,Neither age nor clinical kidney function,No stool
+Arivale,10.1016/j.xcrm.2024.101646,Stool and circulating metabolites,documented,no,no,not established,yes,Age and eGFR,No verified COPD group
+DATA2873,10.34810/DATA2873,Stool by COPD status and FEV1 percent predicted,absent,no,no,not applicable,no,Age available,No circulating metabolite matrix
+ST002088,10.21228/M87D6G,Plasma and FEV1 in litres from another SPIROMICS release,absent,no,no,not applicable,yes,Age without clinical kidney function,No stool or COPD classification in selected metadata
+AECOPD,10.17632/vymjrkhr22.1,Selected species and paired metabolite blocks,inferred,yes,no,not established,no,Insufficient for paired case-control adjustment,No control blood metabolomics and inferred X-block identity
+XuQ,10.5281/zenodo.22799569 and 10.1038/s43587-022-00193-0,Stool and source-labelled plasma in a family study,documented,no,no,not established,yes,Age and source creatinine or cystatin C,No verified COPD group
+Bowerman,10.1038/s41467-020-19701-0,Stool by COPD status,absent,no,no,not applicable,no,Individual covariates unavailable in selected tables,No paired blood matrix in selected tables

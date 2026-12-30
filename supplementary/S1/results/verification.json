@@ -1,0 +1,40 @@
+{
+  "bh_checks": 15,
+  "candidate_count": 5,
+  "display_counts": {
+    "arivale_shown": 8,
+    "features": 71,
+    "selected": 11,
+    "shared": 38,
+    "significant_hippurate": 29,
+    "significant_unnamed": 3,
+    "stool_shown": 10,
+    "terminal_nan": 7
+  },
+  "max_absolute_q_discrepancy": 1.1102230246251565e-16,
+  "pairing_release_counts": [
+    7,
+    3,
+    1,
+    0,
+    0,
+    0,
+    7,
+    2,
+    0,
+    0,
+    0,
+    0
+  ],
+  "st001639_archive_status": {
+    "insufficient_complete_cases": 163,
+    "ok": 985,
+    "rank_deficient_design": 26
+  },
+  "st001639_refit_status": {
+    "n_below_50": 163,
+    "ok": 954,
+    "rank_deficient": 26,
+    "unit_leverage_contrast_only": 31
+  }
+}

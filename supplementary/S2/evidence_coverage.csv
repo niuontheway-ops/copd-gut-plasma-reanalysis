@@ -1,0 +1,8 @@
+release,stool,blood,copd_label,restriction
+ST001639,No,Yes,Cases and|controls,No stool or clinical kidney|measures. Age unavailable.
+Arivale,Yes,Yes,Unverified,456 stool–blood pairs.|No verified COPD grouping.
+XuQ,Yes,Yes,Unverified,305 pairs. Source reports|plasma. COPD unverified.
+DATA2873,Yes,No,Cases and|controls,No blood metabolite data.|FEV₁ % predicted available.
+Bowerman,Yes,No,Cases and|controls,No paired blood in the|analysed tables.
+ST002088,No,Yes,Unavailable,FEV₁ in litres. Duplicate|release of ST001639.
+AECOPD,Selected|species,Inferred|signals,Case|pairs only,22 cases. Blood block|inferred. No control pairs.

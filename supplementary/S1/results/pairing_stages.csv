@@ -1,0 +1,13 @@
+scenario,stage,condition,n_releases,denominator,releases
+Including inferred AECOPD blood block,0,Eligible processed releases,7,7,ST001639 | Arivale | DATA2873 | ST002088 | AECOPD | XuQ | Bowerman
+Including inferred AECOPD blood block,1,Any stool and circulating signal linked within a person,3,7,Arivale | AECOPD | XuQ
+Including inferred AECOPD blood block,2,At least one such COPD case,1,7,AECOPD
+Including inferred AECOPD blood block,3,At least one such control as well,0,7,
+Including inferred AECOPD blood block,4,Same visit verified in both groups,0,7,
+Including inferred AECOPD blood block,5,All five blood annotations available,0,7,
+Documented blood only,0,Eligible processed releases,7,7,ST001639 | Arivale | DATA2873 | ST002088 | AECOPD | XuQ | Bowerman
+Documented blood only,1,Any stool and circulating signal linked within a person,2,7,Arivale | XuQ
+Documented blood only,2,At least one such COPD case,0,7,
+Documented blood only,3,At least one such control as well,0,7,
+Documented blood only,4,Same visit verified in both groups,0,7,
+Documented blood only,5,All five blood annotations available,0,7,

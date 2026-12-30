@@ -1,0 +1,65 @@
+[
+  {
+    "file": "AN002681.mwtab",
+    "source": "https://www.metabolomicsworkbench.org/rest/study/analysis_id/AN002681/mwtab/txt",
+    "bytes": 1617474,
+    "sha256": "3d16664f854d62cebd2f154d800bfc7681c1bc29d23f3abc61b5ca0f32d63366",
+    "cache_time_utc": "2026-12-30T16:25:27.151104+00:00"
+  },
+  {
+    "file": "AN002682.mwtab",
+    "source": "https://www.metabolomicsworkbench.org/rest/study/analysis_id/AN002682/mwtab/txt",
+    "bytes": 1326442,
+    "sha256": "667d8493dfc087a45a35be41a01146830a500f396c07a91928604cc818eeafe1",
+    "cache_time_utc": "2026-12-30T16:25:44.566066+00:00"
+  },
+  {
+    "file": "AN002683.mwtab",
+    "source": "https://www.metabolomicsworkbench.org/rest/study/analysis_id/AN002683/mwtab/txt",
+    "bytes": 2778648,
+    "sha256": "0a290c229f97732d11ab086c4694bc37fba20f8f7b996b328a60bbc4096a9e30",
+    "cache_time_utc": "2026-12-30T16:25:47.187018+00:00"
+  },
+  {
+    "file": "AN002684.mwtab",
+    "source": "https://www.metabolomicsworkbench.org/rest/study/analysis_id/AN002684/mwtab/txt",
+    "bytes": 621419,
+    "sha256": "b86263967291b85149aa074504a27db87ab849584066a8e32c44dbbc046477cb",
+    "cache_time_utc": "2026-12-30T16:25:49.065726+00:00"
+  },
+  {
+    "file": "AN002681_data",
+    "source": "https://www.metabolomicsworkbench.org/rest/study/analysis_id/AN002681/datatable/txt",
+    "bytes": 1537463,
+    "sha256": "17c75c32c2e30dd52bf703e56658877c8047928479c79d095e9357680dc50c35",
+    "cache_time_utc": "2026-12-30T16:28:29.101535+00:00"
+  },
+  {
+    "file": "AN002682_data",
+    "source": "https://www.metabolomicsworkbench.org/rest/study/analysis_id/AN002682/datatable/txt",
+    "bytes": 1462060,
+    "sha256": "cdf0ca3e828df0d8ce92afc5b14c2944dab255f218b4171eb33bef594fabc68b",
+    "cache_time_utc": "2026-12-30T16:28:57.700239+00:00"
+  },
+  {
+    "file": "AN002683_data",
+    "source": "https://www.metabolomicsworkbench.org/rest/study/analysis_id/AN002683/datatable/txt",
+    "bytes": 2996557,
+    "sha256": "3c44335fbcacdca926b56fefc249ec15327a03464dc7234ce6d759a99e9df2d1",
+    "cache_time_utc": "2026-12-30T16:29:05.732365+00:00"
+  },
+  {
+    "file": "AN002684_data",
+    "source": "https://www.metabolomicsworkbench.org/rest/study/analysis_id/AN002684/datatable/txt",
+    "bytes": 602612,
+    "sha256": "a51c27f3f69586959a148e4edf2987a2d12256900264c85e2951c588e1df3445",
+    "cache_time_utc": "2026-12-30T16:29:08.573265+00:00"
+  },
+  {
+    "file": "AN002681.json",
+    "source": "https://www.metabolomicsworkbench.org/rest/study/analysis_id/AN002681/mwtab/json",
+    "bytes": 4182669,
+    "sha256": "76f038104083c6a90fdad1630b2a7ddcb046faf457e065bfde2365b470c10bd4",
+    "cache_time_utc": "2026-12-30T16:26:33.590173+00:00"
+  }
+]

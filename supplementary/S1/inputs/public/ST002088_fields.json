@@ -1,0 +1,21 @@
+{
+  "Additional sample data": [
+    "AGE_DERV_V1",
+    "BMI_CM_V1",
+    "POST_FEV1_DERV_V1",
+    "SMOKING_PACK_YEARS_V1",
+    "adj_density_mesa"
+  ],
+  "Factors": [
+    "GENDER",
+    "RACE.ETH",
+    "SITE_cat",
+    "smokStatus"
+  ],
+  "agreement_with_first_block_for_audited_fields": [
+    true,
+    true,
+    true,
+    true
+  ]
+}

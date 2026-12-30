@@ -1,0 +1,9 @@
+**/raw/
+**/sources/
+**/.deps/
+**/__pycache__/
+**/.env*
+*.mwtab
+*.pyc
+*.key
+*.pem

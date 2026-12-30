@@ -1,0 +1,3 @@
+group,n,male_n,female_n,bmi_mean,current_smoker_n,former_smoker_n,smoking_missing_n
+case,262,154,108,27.96946564885496,85,175,2
+control,374,192,182,28.54893048128342,129,240,5

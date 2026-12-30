@@ -1,0 +1,103 @@
+{
+  "aecopd_paired_audit": {
+    "case_keys_exactly_match_all_omics": true,
+    "case_n": 22,
+    "control_n": 20,
+    "metabolite_control_n": 0
+  },
+  "audit": {
+    "arivale": {
+      "genera_after_filter": 71,
+      "genera_before_filter": 135,
+      "gut_rows": 1062,
+      "matched_rows": 456,
+      "plasma_rows": 486
+    },
+    "candidate_metabolites": [
+      "indolepropionate",
+      "indoleacetate",
+      "indolelactate",
+      "p-cresol sulfate",
+      "hippurate"
+    ],
+    "st001639": {
+      "all_named_estimable": 985,
+      "all_named_exclusion_counts": {
+        "insufficient_complete_cases": 163,
+        "rank_deficient_design": 26
+      },
+      "all_named_fdr_hits": 0,
+      "case": 262,
+      "clinical_rows": 649,
+      "control": 374,
+      "excluded_missing_copd": 12,
+      "hippurate_q_bh_named": 0.9968128933613911,
+      "matrix_samples": 648,
+      "total_features": 1174
+    }
+  },
+  "bowerman_stool_audit": {
+    "bowerman_control_n": 29,
+    "bowerman_copd_n": 28,
+    "frequency_equal_matrix_sum_variant_rows": 3808,
+    "source_sample_columns": 57,
+    "source_variant_rows": 4358
+  },
+  "copd_stool_audit": {
+    "clinical_rows": 90,
+    "exact_genus_overlap": 38,
+    "fev1_complete_case_n": 41,
+    "hippurate_fdr_hit_overlap": 11,
+    "stool_controls": 21,
+    "stool_copd_cases": 44,
+    "stool_rows": 65
+  },
+  "spiromics_fev1_audit": {
+    "clinical_samples": 648,
+    "metabolite_samples": 648,
+    "never_smoker_dash_pack_years_set_to_zero": 55
+  },
+  "xuq_original_source_audit": {
+    "bacteroides_hippurate_cystatin_c_instead_of_creatinine": {
+      "beta": -0.5320637889726173,
+      "ci95_high": -0.4060628107374313,
+      "ci95_low": -0.6580647672078033,
+      "family_stems": 84,
+      "n": 117,
+      "p": 1.2702805976862253e-16
+    },
+    "bacteroides_hippurate_generation_strata": {
+      "offspring": {
+        "beta": -0.5435841805053802,
+        "ci95_high": -0.39285682214629875,
+        "ci95_low": -0.6943115388644616,
+        "family_stems": 70,
+        "n": 81,
+        "p": 1.5669909501516432e-12
+      },
+      "older_parent": {
+        "beta": -0.709217306909091,
+        "ci95_high": -0.43511969450033605,
+        "ci95_low": -0.983314919317846,
+        "family_stems": 37,
+        "n": 37,
+        "p": 3.9503798788615234e-07
+      }
+    },
+    "bacteroides_hippurate_source_adjusted": {
+      "beta": -0.5323214144289021,
+      "ci95_high": -0.40488260549643673,
+      "ci95_low": -0.6597602233613675,
+      "family_stems": 84,
+      "genus": "Bacteroides",
+      "metabolite": "hippurate",
+      "n": 117,
+      "p": 2.6800549720503195e-16,
+      "q_bh_115": 3.082063217857867e-14
+    },
+    "bundle_matched_source_metadata_and_plasma": 305,
+    "control_labels": 124,
+    "control_labels_with_all_12_disease_flags_N": 120,
+    "eligible_control_no_recorded_disease_no_recent_antibiotic": 118
+  }
+}
