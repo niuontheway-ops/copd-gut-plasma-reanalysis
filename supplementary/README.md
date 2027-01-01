@@ -1,11 +1,12 @@
 # Supplementary analyses of COPD, plasma metabolites and stool profiles
 
-The four directories correspond to the supplementary files and tables accompanying the article. The [repository root](../) also contains the original analysis materials and the addendum on adjustment for the relative creatinine signal.
+The S1, S2, S3 and Tables directories mirror the four supplementary archives accompanying the article. The Figures directory contains the rendered images. The [repository root](../) also contains the original analysis materials and the addendum on adjustment for the relative creatinine signal.
 
 | Directory | Contents and use |
 | --- | --- |
 | [S1](S1/README.md) | Audit of seven selected releases, record counts, comparisons with published coefficients and checks of multiple-testing corrections. The scripts work from aggregate inputs. |
-| [S2](S2/README.md) | Plotting code and aggregate inputs for Figures 1, 2, 5, S1, S2, S3 and S6. The remaining figures use the original analysis code and addendum. |
+| [S2](S2/README.md) | [Plotting code and aggregate inputs](Supplementary_File_S2.zip) for Figures 1–5 and S1–S7. The [figure index](S2/figure_index.csv) identifies each input, selection rule and plotting function. |
+| [Figures](Figures/) | Twelve reference images at 600 dpi. Their [SHA-256 checksums](S2/rendered_sha256.csv) are included in S2. |
 | [S3](S3/README.md) | Independent recalculation of the ST001639 plasma contrasts, checks across data exports, model diagnostics and comparisons with historical estimates. |
 | [Tables](Tables/README.txt) | Tables S1–S21 in CSV format and notes on the interpretation of Tables S6, S9, S16 and S18. |
 
@@ -13,7 +14,7 @@ The audit counts seven releases, including two from the same SPIROMICS cohort. I
 
 ## File integrity and archive versions
 
-The [repository checksum list](../SHA256SUMS.txt) covers all four supplementary directories. The files in each directory retain the bytes and layout of the corresponding supplementary ZIP. S1 and S2 also include their own checksum lists. In S3, the frozen results and the separate Table S6 recalculation have their own checksums.
+The [repository checksum list](../SHA256SUMS.txt) covers the four archive directories, the S2 ZIP and all 12 rendered figures. Each archive directory preserves the files and layout of the corresponding supplementary ZIP. S1 and S2 also include their own checksum lists. In S3, the frozen results and the separate Table S6 recalculation have their own checksums.
 
 The [analysis archive](../COPD_GUT_PLASMA_CODE_DERIVED_RESULTS.zip) at the repository root has a shorter filename and revised environment documentation. The analysis is unchanged. The optional import example in [S1](S1/README.md) uses the original filename, `COPD_GUT_PLASMA_CODE_DERIVED_RESULTS_2026-09-26.zip`. For an exact comparison with the historical archive, use the original ZIP from commit `09714cdf795c1104094adf561c42b7c6bff649cc`. Retain the source checksums recorded in S1 for that comparison.
 
@@ -26,6 +27,8 @@ Use a working copy and preserve the distributed files and line endings for check
 | `S1/` | `python -B run_audit.py check --compare` | Python 3.10.6, standard library |
 | `S2/` | `python -B draw_figures.py output` | Python 3.10.6 and the packages in [requirements.txt](S2/requirements.txt) |
 | `S3/` | `python -B check.py` | Python 3.10 and NumPy 2.2.6 |
+
+After running the plotting script from S2, run `python -B verify_files.py output` to check the source files and all 12 regenerated images. Use `python -B verify_files.py ../Figures` to check the distributed images. Different rendering libraries may change file bytes.
 
 S1 compares regenerated results with the distributed checksums. S3 checks the frozen outputs and matches the 1174 feature labels to the archive. These offline checks use aggregate files. To refit the ST001639 models, follow the [S3 instructions](S3/README.md) in a fresh working copy. The source download requires network access. The separate Table S6 calculation uses the same AN002683 mwTab file. Keep downloaded participant-level files out of the repository.
 

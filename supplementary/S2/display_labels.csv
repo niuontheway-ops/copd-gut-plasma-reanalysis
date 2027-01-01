@@ -1,0 +1,28 @@
+figure,order_top_to_bottom,source_file,data_row,source_key,terminal_label,display_label
+3,1,S2.csv,288,taxa_Bacteria.Bacteroidetes.Bacteroidia.Bacteroidales.Bacteroidaceae.Bacteroides,Bacteroides,Bacteroides
+3,2,S2.csv,312,taxa_Bacteria.Firmicutes.Clostridia.Clostridiales.Lachnospiraceae.Lachnoclostridium,Lachnoclostridium,Lachnoclostridium
+3,3,S2.csv,326,taxa_Bacteria.Firmicutes.Clostridia.Clostridiales.Ruminococcaceae.Flavonifractor,Flavonifractor,Flavonifractor
+3,4,S2.csv,338,taxa_Bacteria.Firmicutes.Clostridia.Clostridiales.Ruminococcaceae.Ruminococcaceae_UCG-010,Ruminococcaceae_UCG-010,Ruminococcaceae UCG-010
+3,5,S2.csv,314,taxa_Bacteria.Firmicutes.Clostridia.Clostridiales.Lachnospiraceae.Lachnospiraceae_ND3007_group,Lachnospiraceae_ND3007_group,Lachnospiraceae ND3007 group
+3,6,S2.csv,305,taxa_Bacteria.Firmicutes.Clostridia.Clostridiales.Lachnospiraceae.Blautia,Blautia,Blautia
+3,7,S2.csv,308,taxa_Bacteria.Firmicutes.Clostridia.Clostridiales.Lachnospiraceae.Coprococcus_2,Coprococcus_2,Coprococcus 2
+3,8,S2.csv,300,taxa_Bacteria.Firmicutes.Clostridia.Clostridiales.Clostridiaceae_1.Clostridium_sensu_stricto_1,Clostridium_sensu_stricto_1,Clostridium sensu stricto 1
+4,1,S4.csv,3,Ruminococcaceae_NK4A214_group,Ruminococcaceae_NK4A214_group,Ruminococcaceae NK4A214 group
+4,2,S4.csv,7,Bacteroides,Bacteroides,Bacteroides
+4,3,S4.csv,8,Flavonifractor,Flavonifractor,Flavonifractor
+4,4,S4.csv,11,Streptococcus,Streptococcus,Streptococcus
+4,5,S4.csv,13,Phascolarctobacterium,Phascolarctobacterium,Phascolarctobacterium
+4,6,S4.csv,15,Anaerostipes,Anaerostipes,Anaerostipes
+4,7,S4.csv,17,Lachnoclostridium,Lachnoclostridium,Lachnoclostridium
+4,8,S4.csv,28,Blautia,Blautia,Blautia
+4,9,S4.csv,32,Oscillibacter,Oscillibacter,Oscillibacter
+4,10,S4.csv,34,Romboutsia,Romboutsia,Romboutsia
+S7,1,S15.csv,1,Bifidobacterium,Bifidobacterium,Bifidobacterium
+S7,2,S15.csv,3,Flavonifractor,Flavonifractor,Flavonifractor
+S7,3,S15.csv,4,Bacteroides,Bacteroides,Bacteroides
+S7,4,S15.csv,7,Oscillibacter,Oscillibacter,Oscillibacter
+S7,5,S15.csv,17,Intestinimonas,Intestinimonas,Intestinimonas
+S7,6,S15.csv,18,Negativibacillus,Negativibacillus,Negativibacillus
+S7,7,S15.csv,21,Lachnoclostridium,Lachnoclostridium,Lachnoclostridium
+S7,8,S15.csv,29,Blautia,Blautia,Blautia
+S7,9,S15.csv,31,Ruminococcaceae_NK4A214_group,Ruminococcaceae_NK4A214_group,Ruminococcaceae NK4A214 group
